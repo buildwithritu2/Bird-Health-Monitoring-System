@@ -13,4 +13,4 @@
 - Telegram Bot
 
 ## Author
-Your Name
+Ritu
