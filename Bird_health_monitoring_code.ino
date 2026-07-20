@@ -5,10 +5,10 @@
 #include <DallasTemperature.h>
 
 const char* ssid = "Galaxy S23";
-const char* password = "00000000";
+const char* password = "enter your password";
 
-#define BOTtoken "8801281836:AAHZ7bpksHta3Q_MCo8O6XsCgIY-nRf7Jxk"
-#define CHAT_ID "5839342225"
+#define BOTtoken "Please enter your bot token id"
+#define CHAT_ID "enter your chat id"
 
 WiFiClientSecure client;
 UniversalTelegramBot bot(BOTtoken, client);
